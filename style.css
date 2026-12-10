@@ -1,4 +1,3 @@
-
 :root {
   --orange: #f47735;
   --orange-dark: #df5c20;
@@ -867,6 +866,7 @@ button {
 }
 
 /* CHALLENGES */
+
 .challenges-section {
   padding: 100px 8%;
   background: var(--cream);
@@ -1521,7 +1521,6 @@ button {
   }
 }
 
-
 /* GOOGLE CONTACT FORM */
 
 .contact-form {
@@ -1582,10 +1581,7 @@ button {
   }
 }
 
-
-/* =================================
-   CHALLENGES / HORIZONTAL CARDS
-================================= */
+/* CHALLENGES / HORIZONTAL CARDS */
 
 .challenge-list {
   display: flex;
@@ -1652,10 +1648,7 @@ button {
   transform: translate(4px, -4px);
 }
 
-
-/* =================================
-   TEAM / HORIZONTAL CARDS
-================================= */
+/* TEAM / HORIZONTAL CARDS */
 
 .team-grid {
   display: flex;
@@ -1734,10 +1727,7 @@ button {
   justify-self: end;
 }
 
-
-/* =================================
-   MOBILE
-================================= */
+/* MOBILE */
 
 @media (max-width: 650px) {
   .challenge-card,
@@ -1782,10 +1772,7 @@ button {
   }
 }
 
-
-/* =================================
-   ACTIVITIES DETAIL
-================================= */
+/* ACTIVITIES DETAIL */
 
 .activity-award {
   color: var(--orange-dark);
@@ -1846,236 +1833,321 @@ button {
   }
 }
 
-
 /* セカコイラジオの日付 */
+
 .media-date {
   color: var(--orange);
   font-weight: 800;
 }
 
 /* CHALLENGES 見出しのサイズを活動実績と統一 */
+
 .challenges-section h2 {
   font-size: clamp(30px, 4vw, 44px);
   font-weight: 800;
   letter-spacing: 0.04em;
 }
 
+/* 活動実績：外部投稿リンク */
 
-/* =========================
-   ACTIVITY DETAIL PAGES
-========================= */
-
-.activity-page {
-  background: #fffaf6;
+.activity-external-link {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
 }
 
-.activity-detail-main {
-  min-height: 70vh;
-  padding: 150px 24px 100px;
+.activity-external-link p {
+  margin: 0 0 10px;
+  color: #777;
+  font-size: 0.88rem;
+  line-height: 1.8;
 }
 
-.activity-detail-inner {
-  width: min(900px, 100%);
-  margin: 0 auto;
-}
-
-.activity-back {
+.activity-external-link a {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  margin-bottom: 55px;
-  color: #777;
-  font-size: 0.9rem;
-  text-decoration: none;
-  transition: color 0.3s ease;
-}
-
-.activity-back:hover {
   color: #e87535;
-}
-
-.activity-detail-heading {
-  padding-bottom: 42px;
-  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
-}
-
-.activity-detail-label {
-  margin: 0 0 16px;
-  color: #e87535;
-  font-family: "Outfit", sans-serif;
-  font-size: 0.82rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-}
-
-.activity-detail-date {
-  margin: 0 0 18px;
-  color: #888;
-  font-family: "Outfit", sans-serif;
-  font-size: 0.95rem;
-  font-weight: 600;
-}
-
-.activity-detail-date.media-date {
-  color: #e87535;
-}
-
-.activity-detail-heading h1 {
-  margin: 0 0 22px;
-  color: #292723;
-  font-size: clamp(1.8rem, 4vw, 2.8rem);
-  font-weight: 800;
-  line-height: 1.5;
-}
-
-.activity-detail-award {
-  display: inline-block;
-  margin: 0;
-  padding: 9px 16px;
-  border-radius: 4px;
-  background: #fff0e6;
-  color: #df5c20;
-  font-size: 0.9rem;
-  font-weight: 700;
-}
-
-.activity-detail-body {
-  padding: 48px 0 60px;
-}
-
-.activity-detail-lead {
-  margin: 0 0 48px;
-  color: #292723;
-  font-size: 1.2rem;
-  font-weight: 600;
-  line-height: 2;
-}
-
-.activity-detail-body h2 {
-  margin: 0 0 24px;
-  padding-left: 16px;
-  border-left: 3px solid #f47735;
-  color: #292723;
-  font-size: 1.35rem;
-  font-weight: 700;
-}
-
-.activity-detail-body > p:not(.activity-detail-lead) {
-  margin: 0 0 22px;
-  color: #555;
-  font-size: 0.98rem;
-  line-height: 2.1;
-}
-
-.activity-related-link {
-  margin-top: 55px;
-  padding: 30px;
-  border: 1px solid rgba(244, 119, 53, 0.2);
-  border-radius: 8px;
-  background: #fff;
-}
-
-.activity-related-label {
-  margin: 0 0 12px !important;
-  color: #e87535 !important;
-  font-family: "Outfit", sans-serif;
-  font-size: 0.78rem !important;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-}
-
-.activity-related-link h3 {
-  margin: 0 0 12px;
-  color: #292723;
-  font-size: 1.15rem;
-}
-
-.activity-related-link p:not(.activity-related-label) {
-  margin: 0 0 22px;
-  color: #666;
   font-size: 0.92rem;
-  line-height: 1.9;
+  font-weight: 700;
+  text-decoration: none;
+  transition: opacity 0.3s ease;
 }
 
-.activity-external-button {
+.activity-external-link a:hover {
+  opacity: 0.7;
+}
+
+.activity-external-link a span {
+  font-size: 1rem;
+}
+
+/* ACTIVITIES DETAIL LINK */
+
+.activity-detail-link {
   display: inline-flex;
   align-items: center;
   gap: 12px;
-  padding: 13px 22px;
-  border-radius: 4px;
-  background: #f47735;
-  color: #fff;
+  margin-top: 18px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #e87535;
+  color: #e87535;
   font-size: 0.9rem;
   font-weight: 700;
   text-decoration: none;
-  transition: background 0.3s ease, transform 0.3s ease;
+  transition: gap 0.3s ease, opacity 0.3s ease;
 }
 
-.activity-external-button:hover {
-  background: #df5c20;
-  transform: translateY(-2px);
+.activity-detail-link:hover {
+  gap: 18px;
+  opacity: 0.75;
 }
 
-.activity-coming-soon {
-  display: inline-block;
-  padding: 10px 16px;
-  border: 1px solid #f0c6ad;
-  border-radius: 4px;
-  color: #df5c20;
-  font-size: 0.88rem;
-  font-weight: 600;
+.activity-detail-link span {
+  font-size: 1.1rem;
 }
 
-.activity-bottom-back {
+/* SERVICE SCOPE / BUSINESS OVERVIEW */
+
+.service-scope {
+  margin-bottom: 85px;
+}
+
+.service-scope-heading {
+  max-width: 760px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+.service-scope-label {
+  color: var(--orange-dark);
+  font-family: var(--english);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+}
+
+.service-scope-heading h3 {
+  margin: 12px 0 14px;
+  font-size: clamp(25px, 3vw, 34px);
+  line-height: 1.6;
+  font-weight: 800;
+}
+
+.service-scope-heading > p:last-child {
+  color: var(--gray);
+  font-size: 14px;
+  line-height: 2.1;
+}
+
+.service-audience-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.service-audience-card {
+  position: relative;
+  padding: 30px 32px;
+  background: var(--white);
+  border: 1px solid #f0e3da;
+  border-radius: 5px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service-audience-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(70, 48, 31, 0.07);
+}
+
+.service-audience-top {
   display: flex;
-  flex-direction: column;
-  gap: 10px;
-  padding: 25px 0;
-  border-top: 1px solid rgba(0, 0, 0, 0.1);
-  color: #292723;
-  text-decoration: none;
-  transition: color 0.3s ease;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
 }
 
-.activity-bottom-back:hover {
-  color: #e87535;
+.service-audience-number {
+  color: var(--orange);
+  font-family: var(--english);
+  font-size: 13px;
+  font-weight: 800;
 }
 
-.activity-bottom-back span:first-child {
-  color: #e87535;
-  font-family: "Outfit", sans-serif;
-  font-size: 0.75rem;
+.service-audience-en {
+  color: #b49d8e;
+  font-family: var(--english);
+  font-size: 10px;
   font-weight: 700;
+  letter-spacing: 0.13em;
+}
+
+.service-audience-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 76px;
+  height: 34px;
+  margin-top: 25px;
+  padding: 0 12px;
+  color: var(--orange-dark);
+  background: var(--orange-light);
+  border-radius: 3px;
+  font-family: var(--english);
+  font-size: 10px;
+  font-weight: 800;
   letter-spacing: 0.12em;
 }
 
-.activity-bottom-back span:last-child {
-  font-size: 0.95rem;
-  font-weight: 600;
+.service-audience-card h4 {
+  margin-top: 16px;
+  font-size: 20px;
+  font-weight: 800;
 }
 
-@media (max-width: 768px) {
-  .activity-detail-main {
-    padding: 110px 20px 70px;
+.service-audience-target {
+  margin: 5px 0 12px;
+  color: var(--orange-dark);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.service-audience-card > p:last-child {
+  color: var(--gray);
+  font-size: 13px;
+  line-height: 2;
+}
+
+.service-scenes {
+  margin-top: 28px;
+  padding: 27px 30px 30px;
+  background: #fff5ee;
+  border: 1px solid #f3e3d8;
+  border-radius: 5px;
+}
+
+.service-scenes-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.service-scenes-heading span {
+  color: var(--orange-dark);
+  font-family: var(--english);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+}
+
+.service-scenes-heading p {
+  color: var(--gray);
+  font-size: 12px;
+}
+
+.service-scene-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.service-scene-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  min-height: 105px;
+  padding: 18px 16px;
+  background: var(--white);
+  border: 1px solid #f0e6df;
+}
+
+.service-scene-number {
+  color: var(--orange);
+  font-family: var(--english);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.service-scene-card h4 {
+  margin-bottom: 5px;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.service-scene-card p {
+  color: var(--gray);
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.service-current-heading {
+  margin: 0 0 35px;
+  padding: 32px 35px;
+  background: var(--white);
+  border-left: 4px solid var(--orange);
+}
+
+.service-current-label {
+  display: inline-block;
+  color: var(--orange-dark);
+  font-family: var(--english);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+}
+
+.service-current-heading h3 {
+  margin: 10px 0 8px;
+  font-size: clamp(20px, 2.5vw, 27px);
+  font-weight: 800;
+}
+
+.service-current-heading p {
+  color: var(--gray);
+  font-size: 13px;
+  line-height: 2;
+}
+
+@media (max-width: 800px) {
+  .service-scope {
+    margin-bottom: 60px;
   }
 
-  .activity-back {
-    margin-bottom: 38px;
+  .service-audience-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
   }
 
-  .activity-detail-heading {
-    padding-bottom: 30px;
+  .service-audience-card {
+    padding: 25px;
   }
 
-  .activity-detail-body {
-    padding: 35px 0 45px;
+  .service-scenes {
+    padding: 23px 20px;
   }
 
-  .activity-detail-lead {
-    font-size: 1.05rem;
+  .service-scenes-heading {
+    display: block;
   }
 
-  .activity-related-link {
-    padding: 22px;
+  .service-scenes-heading p {
+    margin-top: 7px;
+  }
+
+  .service-scene-grid {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .service-scene-card {
+    min-height: auto;
+    padding: 15px;
+  }
+
+  .service-current-heading {
+    padding: 25px 22px;
   }
 }
