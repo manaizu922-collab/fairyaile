@@ -1,25 +1,135 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <!-- Google Search Console -->
-  <meta name="google-site-verification" content="ZiSC9gEFBR5RuJlVEu_l8HoCVyftzPLGevumGvbq9qI" />
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="fairyaileは、大学受験における合理的配慮の情報整理や書類準備を支援するサービスを開発しています。">
-  <title>fairyaile｜可能性を、ひらく。</title>
+
+  <meta name="description" content="合同会社FAIRYAILEは、大学受験における合理的配慮の情報整理や書類準備を支援するサービスを開発しています。">
+
+  <meta property="og:site_name" content="FAIRYAILE">
+  <meta property="og:title" content="FAIRYAILE｜可能性を、ひらく。">
+  <meta property="og:description" content="合同会社FAIRYAILEは、大学受験における合理的配慮の情報整理や書類準備を支援します。">
+
+  <title>FAIRYAILE｜可能性を、ひらく。</title>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "合同会社FAIRYAILE",
+    "alternateName": "FAIRYAILE",
+    "url": "https://fairyaile.co.jp/"
+  }
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* CONTACTボタン */
+
+    .contact-actions {
+      display: flex;
+      align-items: stretch;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 28px;
+    }
+
+    .contact-actions .contact-button,
+    .contact-actions .line-contact-button {
+      box-sizing: border-box;
+      min-height: 58px;
+      min-width: 220px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 14px 22px;
+      border-radius: 999px;
+      font: inherit;
+      font-weight: 700;
+      text-decoration: none;
+      transition:
+        transform .2s ease,
+        background .2s ease,
+        border-color .2s ease;
+    }
+
+    .contact-actions .contact-button:hover,
+    .contact-actions .line-contact-button:hover {
+      transform: translateY(-2px);
+    }
+
+    /* LINEボタン */
+
+    .contact-actions .line-contact-button {
+      color: #fff;
+      background: transparent;
+      border: 1px solid rgba(255,255,255,.72);
+    }
+
+    .contact-actions .line-contact-button:hover {
+      background: rgba(255,255,255,.12);
+    }
+
+    .line-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: #06C755;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      font-size: 10px;
+      font-weight: 800;
+    }
+
+    .line-contact-button small {
+      display: block;
+      margin-top: 2px;
+      font-size: 11px;
+      font-weight: 400;
+      opacity: .8;
+    }
+
+    .line-arrow {
+      margin-left: 4px;
+    }
+
+    /* スマートフォン */
+
+    @media (max-width: 560px) {
+      .contact-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .contact-actions .contact-button,
+      .contact-actions .line-contact-button {
+        width: 100%;
+        min-width: 0;
+      }
+    }
+  </style>
+
   <script src="script.js" defer></script>
 </head>
 
 <body>
+
+  <!-- HEADER -->
   <header class="header">
     <div class="header-inner">
-      <a href="#home" class="logo">fairyaile<span>.</span></a>
+
+      <a href="#home" class="logo">FAIRYAILE<span>.</span></a>
 
       <button class="menu-toggle" id="menu-toggle"
         aria-label="メニューを開く" aria-expanded="false">
@@ -37,6 +147,7 @@
         <a href="#company">COMPANY</a>
         <a href="#contact" class="nav-contact">CONTACT <span>↗</span></a>
       </nav>
+
     </div>
   </header>
 
@@ -44,12 +155,15 @@
 
     <!-- HERO -->
     <section class="hero" id="home">
+
       <div class="hero-decoration hero-decoration-one"></div>
       <div class="hero-decoration hero-decoration-two"></div>
       <div class="hero-grid"></div>
 
       <div class="hero-inner">
+
         <div class="hero-content">
+
           <p class="eyebrow">OPEN UP YOUR POSSIBILITIES.</p>
 
           <h1>
@@ -61,7 +175,7 @@
 
           <p class="hero-description">
             一人ひとりが、自分の未来を選べる社会へ。<br>
-            fairyaileは、大学受験における合理的配慮の<br class="pc-only">
+            FAIRYAILEは、大学受験における合理的配慮の<br class="pc-only">
             情報整理や書類準備を支援するサービスを開発しています。
           </p>
 
@@ -69,13 +183,16 @@
             <a href="#service" class="button button-primary">
               OUR SERVICE <span>↗</span>
             </a>
+
             <a href="#about" class="button button-outline">
               ABOUT US <span>→</span>
             </a>
           </div>
+
         </div>
 
         <div class="hero-visual" aria-hidden="true">
+
           <div class="visual-circle circle-back"></div>
           <div class="visual-circle circle-front"></div>
 
@@ -89,19 +206,23 @@
 
           <div class="visual-dot dot-one"></div>
           <div class="visual-dot dot-two"></div>
+
         </div>
+
       </div>
 
       <div class="hero-bottom">
         <span>CREATE A FUTURE WITHOUT LIMITS.</span>
         <a href="#about">SCROLL <span>↓</span></a>
       </div>
+
     </section>
 
 
     <!-- ABOUT -->
     <section class="section about-section" id="about">
       <div class="section-inner">
+
         <div class="section-heading">
           <p class="section-label">01 / ABOUT US</p>
           <h2>私たちについて</h2>
@@ -109,6 +230,7 @@
         </div>
 
         <div class="about-content">
+
           <div class="about-lead">
             <p class="large-copy">
               誰もが、自分の可能性を<br>
@@ -131,9 +253,11 @@
               一人ひとりが自分らしい進路を選べる未来を目指しています。
             </p>
           </div>
+
         </div>
 
         <div class="about-cards">
+
           <article class="info-card">
             <span class="card-number">01</span>
             <h3>ISSUE</h3>
@@ -151,7 +275,9 @@
             <h3>OUR PURPOSE</h3>
             <p>誰もが自分の可能性を信じ、進みたい未来を選べる社会を目指します。</p>
           </article>
+
         </div>
+
       </div>
     </section>
 
@@ -159,6 +285,7 @@
     <!-- SERVICE -->
     <section class="section service-section" id="service">
       <div class="section-inner">
+
         <div class="section-heading">
           <p class="section-label">02 / OUR SERVICE</p>
           <h2>事業・サービス</h2>
@@ -166,24 +293,29 @@
         </div>
 
         <div class="service-scope">
+
           <div class="service-scope-heading">
             <p class="service-scope-label">OUR APPROACH</p>
             <h3>合理的配慮を、もっと身近に。</h3>
             <p>
               申請する人にも、支援を提供する大学にも。
-              fairyaileは、双方をつなぐ仕組みづくりを目指しています。
+              FAIRYAILEは、双方をつなぐ仕組みづくりを目指しています。
             </p>
           </div>
 
           <div class="service-audience-grid">
+
             <article class="service-audience-card">
               <div class="service-audience-top">
                 <span class="service-audience-number">01</span>
                 <span class="service-audience-en">FOR APPLICANTS</span>
               </div>
+
               <div class="service-audience-icon" aria-hidden="true">PERSON</div>
+
               <h4>申請者側への支援</h4>
               <p class="service-audience-target">高校生・大学生など</p>
+
               <p>
                 合理的配慮を必要とする人の情報整理や申請準備を支援し、
                 必要な配慮を伝えやすくする仕組みを目指します。
@@ -195,23 +327,29 @@
                 <span class="service-audience-number">02</span>
                 <span class="service-audience-en">FOR UNIVERSITIES</span>
               </div>
+
               <div class="service-audience-icon" aria-hidden="true">CAMPUS</div>
+
               <h4>大学側への支援</h4>
               <p class="service-audience-target">大学・教育機関など</p>
+
               <p>
                 申請情報の整理や管理、支援内容の共有など、
                 円滑な合理的配慮の提供につながる仕組みを目指します。
               </p>
             </article>
+
           </div>
 
           <div class="service-scenes">
+
             <div class="service-scenes-heading">
               <span>SUPPORT SCENES</span>
               <p>さまざまな場面における合理的配慮を支援します。</p>
             </div>
 
             <div class="service-scene-grid">
+
               <article class="service-scene-card">
                 <span class="service-scene-number">01</span>
                 <div>
@@ -235,8 +373,10 @@
                   <p>就職活動・採用試験など</p>
                 </div>
               </article>
+
             </div>
           </div>
+
         </div>
 
         <div class="service-current-heading">
@@ -249,6 +389,7 @@
         </div>
 
         <div class="service-main">
+
           <div class="service-copy">
             <p class="service-tag">UNIVERSITY ENTRANCE SUPPORT</p>
 
@@ -263,6 +404,7 @@
             </p>
 
             <div class="service-buttons">
+
               <a
                 href="https://go-high-yxk.pages.dev/"
                 target="_blank"
@@ -275,16 +417,19 @@
               <a href="#contact" class="text-link">
                 サービスについて問い合わせる <span>↗</span>
               </a>
+
             </div>
           </div>
 
           <div class="service-visual">
+
             <div class="service-visual-top">
-              <span>fairyaile</span>
+              <span>FAIRYAILE</span>
               <span class="service-status">IN DEVELOPMENT</span>
             </div>
 
             <div class="service-mockup">
+
               <div class="mockup-header">
                 <span class="mockup-logo">f.</span>
                 <span>大学情報を探す</span>
@@ -320,13 +465,17 @@
                 </div>
                 <span>→</span>
               </div>
+
             </div>
 
             <p class="mockup-caption">SERVICE IMAGE / CONCEPT</p>
+
           </div>
+
         </div>
 
         <div class="service-features">
+
           <div class="feature">
             <span>01</span>
             <div>
@@ -350,18 +499,21 @@
               <p>出願に向けた書類準備をサポート。</p>
             </div>
           </div>
+
         </div>
 
         <p class="service-note">
           ※現在のアプリは大学受験向けです。今後は大学入学後の学生生活など、
           さまざまな場面への支援にも取り組んでいきます。
         </p>
+
       </div>
     </section>
 
 
     <!-- VISION -->
     <section class="vision-section" id="vision">
+
       <div class="vision-decoration"></div>
 
       <div class="vision-inner">
@@ -381,12 +533,14 @@
 
         <div class="vision-bottom">A FUTURE WHERE EVERYONE CAN CHOOSE.</div>
       </div>
+
     </section>
 
 
     <!-- ACTIVITIES -->
     <section class="section activities-section" id="activities">
       <div class="section-inner">
+
         <div class="section-heading">
           <p class="section-label">04 / ACTIVITIES</p>
           <h2>活動・実績</h2>
@@ -394,6 +548,7 @@
         </div>
 
         <div class="timeline">
+
           <article class="timeline-item">
             <div class="timeline-date media-date">2026.12.10</div>
             <div class="timeline-content">
@@ -434,13 +589,14 @@
             <div class="timeline-date">2026</div>
             <div class="timeline-content">
               <span class="timeline-category">PROJECT</span>
-              <h3>fairyaile プロジェクト始動</h3>
+              <h3>FAIRYAILE プロジェクト始動</h3>
               <p>
                 大学受験における合理的配慮の課題解決を目指し、
                 サービス開発を開始しました。
               </p>
             </div>
           </article>
+
         </div>
       </div>
     </section>
@@ -449,6 +605,7 @@
     <!-- TEAM -->
     <section class="section team-section" id="team">
       <div class="section-inner">
+
         <div class="section-heading">
           <p class="section-label">06 / OUR TEAM</p>
           <h2>チーム</h2>
@@ -460,6 +617,7 @@
             Different perspectives.<br>
             <span>One shared purpose.</span>
           </p>
+
           <p class="team-description">
             それぞれ異なる経験や専門性を持つメンバーが集まり、
             一人ひとりの可能性をひらくために活動しています。
@@ -467,16 +625,19 @@
         </div>
 
         <div class="team-grid">
+
           <article class="member-card">
             <div class="member-side">
               <span class="member-number">01</span>
               <span class="member-role">REPRESENTATIVE</span>
             </div>
+
             <div class="member-main">
               <h3>岩渕 悠乃</h3>
               <p class="member-school">東京大学</p>
               <p class="member-position">代表</p>
             </div>
+
             <span class="member-arrow">↗</span>
           </article>
 
@@ -485,11 +646,13 @@
               <span class="member-number">02</span>
               <span class="member-role">ENGINEER</span>
             </div>
+
             <div class="member-main">
               <h3>神崎 心</h3>
               <p class="member-school">静岡大学</p>
               <p class="member-position">エンジニア</p>
             </div>
+
             <span class="member-arrow">↗</span>
           </article>
 
@@ -498,13 +661,16 @@
               <span class="member-number">03</span>
               <span class="member-role">ENGINEER</span>
             </div>
+
             <div class="member-main">
               <h3>泉谷 茉那</h3>
               <p class="member-school">帝塚山高校</p>
               <p class="member-position">エンジニア</p>
             </div>
+
             <span class="member-arrow">↗</span>
           </article>
+
         </div>
       </div>
     </section>
@@ -513,6 +679,7 @@
     <!-- COMPANY -->
     <section class="section company-section" id="company">
       <div class="section-inner">
+
         <div class="section-heading">
           <p class="section-label">07 / COMPANY</p>
           <h2>会社概要</h2>
@@ -520,26 +687,32 @@
         </div>
 
         <div class="company-table">
+
           <div class="company-row">
             <div>会社名</div>
             <p>合同会社FAIRYAILE</p>
           </div>
+
           <div class="company-row">
             <div>代表者</div>
             <p>岩渕悠乃</p>
           </div>
+
           <div class="company-row">
             <div>設立年月日</div>
             <p>2026年11月4日</p>
           </div>
+
           <div class="company-row">
             <div>所在地</div>
             <p>東京都渋谷区神南1丁目11番4号 FPGリンクス神南5階</p>
           </div>
+
           <div class="company-row">
             <div>事業内容</div>
             <p>大学受験における合理的配慮の情報整理・書類準備支援</p>
           </div>
+
         </div>
       </div>
     </section>
@@ -548,11 +721,13 @@
     <!-- SUPPORT / JOIN US -->
     <section class="support-section" id="support">
       <div class="support-inner">
+
         <p class="section-label">08 / JOIN OUR PROJECT</p>
+
         <h2>私たちの活動を、<br>一緒に支えませんか。</h2>
 
         <p class="support-lead">
-          fairyaileでは、私たちの想いに共感し、
+          FAIRYAILEでは、私たちの想いに共感し、
           活動を応援・支援してくださる方を募集しています。
         </p>
 
@@ -569,6 +744,7 @@
         <p class="support-note">
           あなたの小さな協力が、誰かの可能性を広げる一歩に。
         </p>
+
       </div>
     </section>
 
@@ -576,6 +752,7 @@
     <!-- CONTACT -->
     <section class="contact-section" id="contact">
       <div class="contact-inner">
+
         <p class="section-label light-label">09 / CONTACT</p>
         <p class="contact-en">LET'S TALK.</p>
 
@@ -586,14 +763,31 @@
           お気軽にお問い合わせください。
         </p>
 
-        <a
-          href="https://docs.google.com/forms/d/e/1FAIpQLSfU2KfIXKoZVK5o2p5Y2hDzXkgGx_g9fmk3-Q0yqiBMTwynsw/viewform?usp=dialog"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="contact-button"
-        >
-          CONTACT US <span>↗</span>
-        </a>
+        <div class="contact-actions">
+
+          <a
+            href="https://docs.google.com/forms/d/e/1FAIpQLSfU2KfIXKoZVK5o2p5Y2hDzXkgGx_g9fmk3-Q0yqiBMTwynsw/viewform?usp=dialog"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-button"
+          >
+            お問い合わせ <span>↗</span>
+          </a>
+
+          <a
+            href="https://lin.ee/PATp9m0"
+            class="line-contact-button"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="公式LINEで相談する"
+          >
+            <span class="line-icon">LINE</span>
+            <span>公式LINE <small>友だち追加</small></span>
+            <span class="line-arrow">↗</span>
+          </a>
+
+        </div>
+
       </div>
     </section>
 
@@ -602,9 +796,11 @@
 
   <!-- FOOTER -->
   <footer class="footer">
+
     <div class="footer-main">
+
       <div>
-        <a href="#home" class="footer-logo">fairyaile<span>.</span></a>
+        <a href="#home" class="footer-logo">FAIRYAILE<span>.</span></a>
         <p class="footer-tagline">可能性を、ひらく。</p>
       </div>
 
@@ -613,12 +809,14 @@
         <a href="https://x.com/goritekihairyo?s=11" target="_blank" rel="noopener noreferrer">X ↗</a>
         <a href="#contact">CONTACT ↗</a>
       </div>
+
     </div>
 
     <div class="footer-bottom">
-      <span>© <span id="year"></span> fairyaile. All Rights Reserved.</span>
+      <span>© <span id="year"></span> FAIRYAILE. All Rights Reserved.</span>
       <a href="#home">BACK TO TOP ↑</a>
     </div>
+
   </footer>
 
 </body>
