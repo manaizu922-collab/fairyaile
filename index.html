@@ -104,8 +104,6 @@
       margin-left: 4px;
     }
 
-    /* スマートフォン */
-
     @media (max-width: 560px) {
       .contact-actions {
         flex-direction: column;
@@ -118,17 +116,104 @@
         min-width: 0;
       }
     }
+
+    /* NEWS */
+
+    .news-section {
+      background: #fffaf6;
+    }
+
+    .news-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .news-item {
+      background: #fff;
+      border: 1px solid #f0dfd2;
+      border-radius: 18px;
+      overflow: hidden;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+
+    .news-item:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 24px rgba(80, 45, 20, .08);
+    }
+
+    .news-item a {
+      display: grid;
+      grid-template-columns: 150px 1fr auto;
+      align-items: center;
+      gap: 20px;
+      padding: 24px;
+      color: #292723;
+      text-decoration: none;
+    }
+
+    .news-meta {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .news-date {
+      font-family: "Outfit", sans-serif;
+      font-size: 14px;
+      color: #6b625b;
+    }
+
+    .news-category {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: #fff0e6;
+      color: #b94b19;
+      font-family: "Outfit", sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .news-title {
+      margin: 0;
+      font-size: 18px;
+      line-height: 1.7;
+      font-weight: 700;
+    }
+
+    .news-arrow {
+      color: #df5c20;
+      font-size: 22px;
+    }
+
+    @media (max-width: 700px) {
+      .news-item a {
+        grid-template-columns: 1fr auto;
+        gap: 10px;
+        padding: 18px;
+      }
+
+      .news-meta {
+        grid-column: 1 / -1;
+        flex-direction: row;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+
+      .news-title {
+        font-size: 16px;
+      }
+    }
   </style>
 
   <script src="script.js" defer></script>
 </head>
 
 <body>
-
-  <!-- HEADER -->
   <header class="header">
     <div class="header-inner">
-
       <a href="#home" class="logo">FAIRYAILE<span>.</span></a>
 
       <button class="menu-toggle" id="menu-toggle"
@@ -141,13 +226,13 @@
         <a href="#about">ABOUT</a>
         <a href="#service">SERVICE</a>
         <a href="#vision">VISION</a>
+        <a href="#news">NEWS</a>
         <a href="#activities">ACTIVITIES</a>
         <a href="#challenges">CHALLENGES</a>
         <a href="#team">TEAM</a>
         <a href="#company">COMPANY</a>
         <a href="#contact" class="nav-contact">CONTACT <span>↗</span></a>
       </nav>
-
     </div>
   </header>
 
@@ -155,15 +240,12 @@
 
     <!-- HERO -->
     <section class="hero" id="home">
-
       <div class="hero-decoration hero-decoration-one"></div>
       <div class="hero-decoration hero-decoration-two"></div>
       <div class="hero-grid"></div>
 
       <div class="hero-inner">
-
         <div class="hero-content">
-
           <p class="eyebrow">OPEN UP YOUR POSSIBILITIES.</p>
 
           <h1>
@@ -183,16 +265,13 @@
             <a href="#service" class="button button-primary">
               OUR SERVICE <span>↗</span>
             </a>
-
             <a href="#about" class="button button-outline">
               ABOUT US <span>→</span>
             </a>
           </div>
-
         </div>
 
         <div class="hero-visual" aria-hidden="true">
-
           <div class="visual-circle circle-back"></div>
           <div class="visual-circle circle-front"></div>
 
@@ -206,23 +285,19 @@
 
           <div class="visual-dot dot-one"></div>
           <div class="visual-dot dot-two"></div>
-
         </div>
-
       </div>
 
       <div class="hero-bottom">
         <span>CREATE A FUTURE WITHOUT LIMITS.</span>
         <a href="#about">SCROLL <span>↓</span></a>
       </div>
-
     </section>
 
 
     <!-- ABOUT -->
     <section class="section about-section" id="about">
       <div class="section-inner">
-
         <div class="section-heading">
           <p class="section-label">01 / ABOUT US</p>
           <h2>私たちについて</h2>
@@ -230,7 +305,6 @@
         </div>
 
         <div class="about-content">
-
           <div class="about-lead">
             <p class="large-copy">
               誰もが、自分の可能性を<br>
@@ -253,11 +327,9 @@
               一人ひとりが自分らしい進路を選べる未来を目指しています。
             </p>
           </div>
-
         </div>
 
         <div class="about-cards">
-
           <article class="info-card">
             <span class="card-number">01</span>
             <h3>ISSUE</h3>
@@ -275,9 +347,7 @@
             <h3>OUR PURPOSE</h3>
             <p>誰もが自分の可能性を信じ、進みたい未来を選べる社会を目指します。</p>
           </article>
-
         </div>
-
       </div>
     </section>
 
@@ -285,7 +355,6 @@
     <!-- SERVICE -->
     <section class="section service-section" id="service">
       <div class="section-inner">
-
         <div class="section-heading">
           <p class="section-label">02 / OUR SERVICE</p>
           <h2>事業・サービス</h2>
@@ -293,7 +362,6 @@
         </div>
 
         <div class="service-scope">
-
           <div class="service-scope-heading">
             <p class="service-scope-label">OUR APPROACH</p>
             <h3>合理的配慮を、もっと身近に。</h3>
@@ -304,18 +372,14 @@
           </div>
 
           <div class="service-audience-grid">
-
             <article class="service-audience-card">
               <div class="service-audience-top">
                 <span class="service-audience-number">01</span>
                 <span class="service-audience-en">FOR APPLICANTS</span>
               </div>
-
               <div class="service-audience-icon" aria-hidden="true">PERSON</div>
-
               <h4>申請者側への支援</h4>
               <p class="service-audience-target">高校生・大学生など</p>
-
               <p>
                 合理的配慮を必要とする人の情報整理や申請準備を支援し、
                 必要な配慮を伝えやすくする仕組みを目指します。
@@ -327,29 +391,23 @@
                 <span class="service-audience-number">02</span>
                 <span class="service-audience-en">FOR UNIVERSITIES</span>
               </div>
-
               <div class="service-audience-icon" aria-hidden="true">CAMPUS</div>
-
               <h4>大学側への支援</h4>
               <p class="service-audience-target">大学・教育機関など</p>
-
               <p>
                 申請情報の整理や管理、支援内容の共有など、
                 円滑な合理的配慮の提供につながる仕組みを目指します。
               </p>
             </article>
-
           </div>
 
           <div class="service-scenes">
-
             <div class="service-scenes-heading">
               <span>SUPPORT SCENES</span>
               <p>さまざまな場面における合理的配慮を支援します。</p>
             </div>
 
             <div class="service-scene-grid">
-
               <article class="service-scene-card">
                 <span class="service-scene-number">01</span>
                 <div>
@@ -373,10 +431,8 @@
                   <p>就職活動・採用試験など</p>
                 </div>
               </article>
-
             </div>
           </div>
-
         </div>
 
         <div class="service-current-heading">
@@ -389,7 +445,6 @@
         </div>
 
         <div class="service-main">
-
           <div class="service-copy">
             <p class="service-tag">UNIVERSITY ENTRANCE SUPPORT</p>
 
@@ -404,7 +459,6 @@
             </p>
 
             <div class="service-buttons">
-
               <a
                 href="https://go-high-yxk.pages.dev/"
                 target="_blank"
@@ -417,19 +471,16 @@
               <a href="#contact" class="text-link">
                 サービスについて問い合わせる <span>↗</span>
               </a>
-
             </div>
           </div>
 
           <div class="service-visual">
-
             <div class="service-visual-top">
               <span>FAIRYAILE</span>
               <span class="service-status">IN DEVELOPMENT</span>
             </div>
 
             <div class="service-mockup">
-
               <div class="mockup-header">
                 <span class="mockup-logo">f.</span>
                 <span>大学情報を探す</span>
@@ -465,17 +516,13 @@
                 </div>
                 <span>→</span>
               </div>
-
             </div>
 
             <p class="mockup-caption">SERVICE IMAGE / CONCEPT</p>
-
           </div>
-
         </div>
 
         <div class="service-features">
-
           <div class="feature">
             <span>01</span>
             <div>
@@ -499,21 +546,18 @@
               <p>出願に向けた書類準備をサポート。</p>
             </div>
           </div>
-
         </div>
 
         <p class="service-note">
           ※現在のアプリは大学受験向けです。今後は大学入学後の学生生活など、
           さまざまな場面への支援にも取り組んでいきます。
         </p>
-
       </div>
     </section>
 
 
     <!-- VISION -->
     <section class="vision-section" id="vision">
-
       <div class="vision-decoration"></div>
 
       <div class="vision-inner">
@@ -533,36 +577,82 @@
 
         <div class="vision-bottom">A FUTURE WHERE EVERYONE CAN CHOOSE.</div>
       </div>
+    </section>
 
+
+    <!-- NEWS -->
+    <section class="section news-section" id="news">
+      <div class="section-inner">
+        <div class="section-heading">
+          <p class="section-label">04 / NEWS</p>
+          <h2>お知らせ</h2>
+          <p class="section-en">LATEST NEWS</p>
+        </div>
+
+        <div class="news-list">
+
+          <article class="news-item">
+            <a href="news/waffle-empower-next.html">
+              <div class="news-meta">
+                <time class="news-date" datetime="2026-12-20">
+                  2026.12.20
+                </time>
+                <span class="news-category">PROGRAM</span>
+              </div>
+
+              <h3 class="news-title">
+                Waffle Empower Next Programに参加しました
+              </h3>
+
+              <span class="news-arrow" aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <article class="news-item">
+            <a
+              href="https://note.com/happy_frog0815/n/nf4a593fbcf92"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="news-meta">
+                <time class="news-date" datetime="2026-12-10">
+                  2026.12.10
+                </time>
+                <span class="news-category">MEDIA</span>
+              </div>
+
+              <h3 class="news-title">
+                セカコイラジオ出演に関する記事が公開されました
+              </h3>
+
+              <span class="news-arrow" aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+        </div>
+      </div>
     </section>
 
 
     <!-- ACTIVITIES -->
     <section class="section activities-section" id="activities">
       <div class="section-inner">
-
         <div class="section-heading">
-          <p class="section-label">04 / ACTIVITIES</p>
+          <p class="section-label">05 / ACTIVITIES</p>
           <h2>活動・実績</h2>
           <p class="section-en">OUR JOURNEY</p>
         </div>
 
         <div class="timeline">
-
           <article class="timeline-item">
             <div class="timeline-date media-date">2026.12.10</div>
             <div class="timeline-content">
               <span class="timeline-category">RADIO</span>
               <h3>セカコイラジオ 出演</h3>
-              <p class="activity-award">YouTubeにて公開中</p>
-              <a
-      href="https://youtu.be/gZ3azzY4CFA?si=r4dDCelBkntcPkQE"
-      class="activity-detail-link"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      動画を見る <span>↗</span>
-    </a>
+              <p class="activity-award">出演・公開準備中</p>
+              <a href="activities/sekakoi.html" class="activity-detail-link">
+                詳細を見る <span>→</span>
+              </a>
             </div>
           </article>
 
@@ -601,7 +691,6 @@
               </p>
             </div>
           </article>
-
         </div>
       </div>
     </section>
@@ -610,7 +699,6 @@
     <!-- TEAM -->
     <section class="section team-section" id="team">
       <div class="section-inner">
-
         <div class="section-heading">
           <p class="section-label">06 / OUR TEAM</p>
           <h2>チーム</h2>
@@ -622,7 +710,6 @@
             Different perspectives.<br>
             <span>One shared purpose.</span>
           </p>
-
           <p class="team-description">
             それぞれ異なる経験や専門性を持つメンバーが集まり、
             一人ひとりの可能性をひらくために活動しています。
@@ -630,19 +717,16 @@
         </div>
 
         <div class="team-grid">
-
           <article class="member-card">
             <div class="member-side">
               <span class="member-number">01</span>
               <span class="member-role">REPRESENTATIVE</span>
             </div>
-
             <div class="member-main">
               <h3>岩渕 悠乃</h3>
               <p class="member-school">東京大学</p>
               <p class="member-position">代表</p>
             </div>
-
             <span class="member-arrow">↗</span>
           </article>
 
@@ -651,13 +735,11 @@
               <span class="member-number">02</span>
               <span class="member-role">ENGINEER</span>
             </div>
-
             <div class="member-main">
               <h3>神崎 心</h3>
               <p class="member-school">静岡大学</p>
               <p class="member-position">エンジニア</p>
             </div>
-
             <span class="member-arrow">↗</span>
           </article>
 
@@ -666,16 +748,13 @@
               <span class="member-number">03</span>
               <span class="member-role">ENGINEER</span>
             </div>
-
             <div class="member-main">
               <h3>泉谷 茉那</h3>
               <p class="member-school">帝塚山高校</p>
               <p class="member-position">エンジニア</p>
             </div>
-
             <span class="member-arrow">↗</span>
           </article>
-
         </div>
       </div>
     </section>
@@ -684,7 +763,6 @@
     <!-- COMPANY -->
     <section class="section company-section" id="company">
       <div class="section-inner">
-
         <div class="section-heading">
           <p class="section-label">07 / COMPANY</p>
           <h2>会社概要</h2>
@@ -692,7 +770,6 @@
         </div>
 
         <div class="company-table">
-
           <div class="company-row">
             <div>会社名</div>
             <p>合同会社FAIRYAILE</p>
@@ -717,7 +794,6 @@
             <div>事業内容</div>
             <p>大学受験における合理的配慮の情報整理・書類準備支援</p>
           </div>
-
         </div>
       </div>
     </section>
@@ -726,9 +802,7 @@
     <!-- SUPPORT / JOIN US -->
     <section class="support-section" id="support">
       <div class="support-inner">
-
         <p class="section-label">08 / JOIN OUR PROJECT</p>
-
         <h2>私たちの活動を、<br>一緒に支えませんか。</h2>
 
         <p class="support-lead">
@@ -749,7 +823,6 @@
         <p class="support-note">
           あなたの小さな協力が、誰かの可能性を広げる一歩に。
         </p>
-
       </div>
     </section>
 
@@ -757,7 +830,6 @@
     <!-- CONTACT -->
     <section class="contact-section" id="contact">
       <div class="contact-inner">
-
         <p class="section-label light-label">09 / CONTACT</p>
         <p class="contact-en">LET'S TALK.</p>
 
@@ -769,7 +841,6 @@
         </p>
 
         <div class="contact-actions">
-
           <a
             href="https://docs.google.com/forms/d/e/1FAIpQLSfU2KfIXKoZVK5o2p5Y2hDzXkgGx_g9fmk3-Q0yqiBMTwynsw/viewform?usp=dialog"
             target="_blank"
@@ -790,9 +861,7 @@
             <span>公式LINE <small>友だち追加</small></span>
             <span class="line-arrow">↗</span>
           </a>
-
         </div>
-
       </div>
     </section>
 
@@ -801,9 +870,7 @@
 
   <!-- FOOTER -->
   <footer class="footer">
-
     <div class="footer-main">
-
       <div>
         <a href="#home" class="footer-logo">FAIRYAILE<span>.</span></a>
         <p class="footer-tagline">可能性を、ひらく。</p>
@@ -814,14 +881,12 @@
         <a href="https://x.com/goritekihairyo?s=11" target="_blank" rel="noopener noreferrer">X ↗</a>
         <a href="#contact">CONTACT ↗</a>
       </div>
-
     </div>
 
     <div class="footer-bottom">
       <span>© <span id="year"></span> FAIRYAILE. All Rights Reserved.</span>
       <a href="#home">BACK TO TOP ↑</a>
     </div>
-
   </footer>
 
 </body>
